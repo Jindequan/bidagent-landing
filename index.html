@@ -149,7 +149,7 @@ footer{padding:28px 0 48px;border-top:1px solid var(--line);color:var(--mut);fon
 
 </div>
 <script>
-// Lead capture — endpoint wired at deploy; degrades to mailto.
+// Lead capture — events sink on job-api (CORS whitelisted for this origin).
 document.getElementById('lead').addEventListener('submit', async e => {
   e.preventDefault();
   const email = document.getElementById('email').value.trim();
@@ -162,6 +162,18 @@ document.getElementById('lead').addEventListener('submit', async e => {
   }
   document.getElementById('email').value = '';
 });
+
+// Visit beacon — same sink, fire-and-forget, never blocks the page.
+(function(){
+  try {
+    var aid = localStorage.getItem('bd_anon_id');
+    if (!aid) { aid = 'a' + Date.now().toString(36) + Math.random().toString(36).slice(2, 10); localStorage.setItem('bd_anon_id', aid); }
+    var seen = sessionStorage.getItem('bd_seen');
+    var ev = { name: seen ? 'bidagent_page_return' : 'bidagent_page_view', props: { ref: (document.referrer || '').slice(0, 120) }, anon_id: aid };
+    if (!seen) sessionStorage.setItem('bd_seen', '1');
+    fetch('https://job-api.whataicando.site/api/v1/events', {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({events:[ev]}), keepalive: true}).catch(function(){});
+  } catch (_) {}
+})();
 </script>
 </body>
 </html>
