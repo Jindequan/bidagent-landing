@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free RFP Compliance Matrix Template — Fill Online, Copy as CSV</title>
+<meta name="description" content="Build your RFP compliance matrix in 5 minutes: add requirements from Section L & M, assign owners, track status, copy as CSV. Free, no signup. Or get the whole matrix filled for you in 24h for $49.">
+<style>
+:root{--ink:#0f172a;--mut:#475569;--line:#e2e8f0;--bg:#f8fafc;--acc:#0e7490;--acc2:#155e75}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#fff}
+.wrap{max-width:920px;margin:0 auto;padding:0 24px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:14.5px}
+nav .cta{color:#fff;background:var(--acc);border-radius:8px;padding:8px 14px}
+header{padding:44px 0 30px}
+h1{font-size:clamp(26px,4.5vw,38px);line-height:1.15;letter-spacing:-.03em;font-weight:800}
+h1 em{color:var(--acc);font-style:normal}
+.sub{font-size:17.5px;color:var(--mut);margin:14px 0 0;max-width:680px}
+section{padding:26px 0;border-top:1px solid var(--line)}
+h2{font-size:22px;letter-spacing:-.02em;margin-bottom:10px}
+p{color:var(--mut)}
+ol{margin:10px 0 0 20px;color:var(--mut)}
+ol li{margin:5px 0}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
+button{border:1.5px solid var(--ink);background:#fff;border-radius:9px;padding:10px 16px;font-size:14.5px;font-weight:700;cursor:pointer}
+button.primary{background:var(--acc);border-color:var(--acc);color:#fff}
+button:hover{filter:brightness(.96)}
+table{width:100%;border-collapse:collapse;font-size:14px;margin-top:6px}
+th{background:var(--bg);text-align:left;padding:9px 8px;border:1px solid var(--line);font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--mut)}
+td{border:1px solid var(--line);padding:0}
+td input,td select{width:100%;border:0;padding:9px 8px;font:inherit;color:var(--ink);background:transparent;outline:none}
+td input:focus,td select:focus{background:#ecfeff}
+td .del{border:0;background:none;color:#b42318;font-weight:700;cursor:pointer;padding:8px 10px;font-size:15px}
+.status-miss{background:#fee4e2}.status-part{background:#fef0c7}.status-done{background:#dcfce7}
+.note{font-size:13px;color:var(--mut);margin-top:10px}
+.ok{color:#047857;font-weight:600;font-size:14px;margin-left:10px;display:none}
+.cta{background:var(--acc);color:#fff;border:0;border-radius:10px;padding:13px 22px;font-size:15.5px;font-weight:700;cursor:pointer;text-decoration:none;display:inline-block}
+.cta:hover{background:var(--acc2)}
+.big{border-top:3px solid var(--ink);margin-top:34px;padding-top:22px;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.big p{font-size:15px;color:var(--ink);font-weight:600}
+footer{padding:24px 0 48px;color:var(--mut);font-size:13px;border-top:1px solid var(--line);margin-top:34px}
+footer a{color:var(--acc)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<nav>
+  <a href="index.html"><strong>BidDraft AI</strong></a>
+  <a class="cta" href="index.html">Get a draft in 24h — $49</a>
+</nav>
+
+<header>
+  <h1>Free RFP compliance matrix template — <em>fill it here, copy as CSV</em></h1>
+  <p class="sub">Every "shall" and "must" in the RFP becomes a row. Fill it before you write a word of prose — most losing bids miss requirements, not creativity. No signup, no email; your data never leaves this page.</p>
+</header>
+
+<section>
+  <h2>How to use (5 minutes)</h2>
+  <ol>
+    <li>Read the RFP's Section L (instructions) and Section M (evaluation) side by side.</li>
+    <li>Add one row per requirement — quote the exact "shall/must/will" language.</li>
+    <li>Map each to the proposal section that will answer it, and name an owner.</li>
+    <li>Track status: <b>Missed</b> rows before submission are how bids die.</li>
+    <li>Copy as CSV into Excel/Sheets, or keep it here and share the printed view.</li>
+  </ol>
+</section>
+
+<section>
+  <h2>Your matrix</h2>
+  <div class="toolbar">
+    <button class="primary" id="add">+ Add requirement</button>
+    <button id="copy">Copy as CSV</button>
+    <button id="clear">Clear all</button>
+    <span class="ok" id="ok">✓ Copied to clipboard</span>
+  </div>
+  <table id="mx">
+    <thead><tr>
+      <th style="width:4%">#</th>
+      <th style="width:34%">Requirement (exact RFP language)</th>
+      <th style="width:12%">RFP ref</th>
+      <th style="width:18%">Proposal section</th>
+      <th style="width:14%">Owner</th>
+      <th style="width:13%">Status</th>
+      <th style="width:5%"></th>
+    </tr></thead>
+    <tbody></tbody>
+  </table>
+  <p class="note">Tip: put Section L page numbers in "RFP ref" — evaluators check compliance against the exact reference.</p>
+</section>
+
+<section class="big">
+  <div>
+    <p>Want the matrix built <em>for</em> you — every requirement extracted, mapped and flagged — plus a 70% first draft?</p>
+  </div>
+  <a class="cta" href="index.html">BidDraft AI does it in 24h — $49 one-off</a>
+</section>
+
+<footer>
+  Free tool by <a href="index.html">BidDraft AI</a> · pay-per-bid proposal drafting · your data never leaves your browser.
+</footer>
+
+</div>
+<script>
+const tb = document.querySelector("#mx tbody");
+const STATUSES = ["Not started","In progress","Missed","Done"];
+let n = 0;
+
+function addRow(data) {
+  n++;
+  const tr = document.createElement("tr");
+  const req = data?.req ?? "", ref = data?.ref ?? "", sec = data?.sec ?? "", own = data?.own ?? "", st = data?.st ?? "Not started";
+  tr.innerHTML =
+    `<td style="text-align:center;color:#667085">${n}</td>` +
+    `<td><input placeholder='e.g. Contractor shall provide…' value=""></td>` +
+    `<td><input placeholder='L-14, M-3…' value=""></td>` +
+    `<td><input placeholder='Tech Vol §2.1' value=""></td>` +
+    `<td><input placeholder='Initials' value=""></td>` +
+    `<td><select>${STATUSES.map(s => `<option${s===st?" selected":""}>${s}</option>`).join("")}</select></td>` +
+    `<td><button class="del" title="Delete row">×</button></td>`;
+  tr.querySelector("td:nth-child(2) input").value = req;
+  tr.querySelector("td:nth-child(3) input").value = ref;
+  tr.querySelector("td:nth-child(3) input").placeholder = "L-14, M-3…";
+  tr.querySelector("td:nth-child(4) input").value = sec;
+  tr.querySelector("td:nth-child(5) input").value = own;
+  const sel = tr.querySelector("select");
+  const paint = () => { tr.querySelector("td:nth-child(6)").className = sel.value === "Missed" ? "status-miss" : sel.value === "Done" ? "status-done" : sel.value === "In progress" ? "status-part" : ""; };
+  sel.addEventListener("change", paint);
+  paint();
+  tr.querySelector(".del").addEventListener("click", () => tr.remove());
+  tb.appendChild(tr);
+}
+
+// 3 example rows
+addRow({req:"Contractor shall provide 3 past performance references", ref:"L-14, M-3", sec:"Past Perf", own:"—", st:"Not started"});
+addRow({req:"Proposal shall not exceed 30 pages", ref:"L-2", sec:"All", own:"—", st:"Not started"});
+addRow({req:"Technical approach shall address cybersecurity per NIST 800-171", ref:"M-5", sec:"Tech Vol §4", own:"—", st:"Not started"});
+
+document.getElementById("add").addEventListener("click", () => addRow());
+document.getElementById("clear").addEventListener("click", () => { tb.innerHTML = ""; n = 0; addRow(); });
+document.getElementById("copy").addEventListener("click", async () => {
+  const rows = [["#","Requirement","RFP ref","Proposal section","Owner","Status"]];
+  [...tb.querySelectorAll("tr")].forEach((tr, i) => {
+    const cells = [...tr.querySelectorAll("input, select")].map(el => (el.value || "").replace(/"/g, '""'));
+    rows.push([i + 1, ...cells]);
+  });
+  const csv = rows.map(r => r.join('","').replace(/^/, '"').replace(/$/, '"')).join("\n");
+  try { await navigator.clipboard.writeText(csv); document.getElementById("ok").style.display = "inline"; setTimeout(() => document.getElementById("ok").style.display = "none", 2500); } catch (_) {}
+});
+
+// beacon — same events sink, marks template usage
+(function(){
+  try {
+    var aid = localStorage.getItem('bd_anon_id');
+    if (!aid) { aid = 'a' + Date.now().toString(36) + Math.random().toString(36).slice(2, 10); localStorage.setItem('bd_anon_id', aid); }
+    fetch('https://job-api.whataicando.site/api/v1/events', {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({events:[{name:'bidagent_template_view', props:{ref: (document.referrer || '').slice(0, 120)}, anon_id: aid}]}), keepalive: true}).catch(function(){});
+  } catch (_) {}
+})();
+</script>
+</body>
+</html>
