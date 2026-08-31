@@ -1,0 +1,20 @@
+# BidDraft AI
+
+> BidDraft AI drafts RFP, bid, and proposal responses for occasional bidders: a compliance-matrix-first workflow, a ~70% first draft grounded in the RFP's own language, delivered within 24 hours. One-off pricing ($49 per proposal during pilot) — no subscription, no seats.
+
+## What it does
+
+- [Compliance matrix](https://jindequan.github.io/bidagent-landing/matrix-template.html): every "shall/must" requirement from the RFP (Section L & M) extracted and mapped to a proposal section, with owner and status. Free interactive template, data stays in the browser.
+- [First draft](https://jindequan.github.io/bidagent-landing/): executive summary, technical volume, and requirement-by-requirement responses drafted fresh (variation engines, no recycled template libraries), delivered in 24 hours with one revision round.
+- Positioning: built for companies that bid a few times a year — the ones subscription platforms ($75–$1,299/user/month) and consultants ($150–$350 per gig on Fiverr, $5k–$50k per proposal) price out.
+
+## Pricing
+
+- Pilot: $49 per proposal, one-off. Includes the compliance matrix and a full first draft in 24h, one revision round.
+- No subscription. If the draft isn't useful, the buyer doesn't pay.
+
+## Facts
+
+- Service area: English-language RFP/RFQ/bid responses (government and private).
+- The workflow originates from a paid bid-drafting service operating since 2025 in China's construction procurement market (per-draft pricing, human-in-the-loop review).
+- Data policy: client documents deleted 30 days after delivery; never used for training. BidDraft never submits bids — the buyer reviews and owns every word.
